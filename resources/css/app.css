@@ -1,0 +1,181 @@
+* {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #131313;
+            color: #ffffff;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #e2e2e2;
+            border-bottom: 3px solid #a1a1a1;
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .controls {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+            background: rgb(59, 59, 59);
+            padding: 15px 20px;
+            border-radius: 10px;
+        }
+
+        .controls label {
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        #sort-select {
+            padding: 8px 12px;
+            border: 1px solid #000000;
+            border-radius: 6px;
+            color: #e2e2e2;
+            background: rgb(27, 27, 27);
+            font-size: 14px;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: rgb(41, 41, 41);
+            border-radius: 12px;
+            padding: 20px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 12px;
+        }
+
+        .deal-type {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 3px 10px;
+            border-radius: 20px;
+            background: #1b1b1b;
+            color: #0b4edd;
+        }
+
+        .deal-type.sale {
+            background: #1b1b1b;
+            color: #b91c1c;
+        }
+
+        .property-type {
+            font-size: 13px;
+            color: #cdcdce;
+        }
+
+        .card-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #c3c3c3;
+            line-height: 1.4;
+            flex-grow: 1;
+        }
+
+        .details {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .detail-item {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .detail-label {
+            color: #c3c3c3;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .detail-value {
+            font-weight: 600;
+            color: #c3c3c3;
+        }
+
+        .price-highlight {
+            font-size: 20px;
+            font-weight: 700;
+            color: #059669;
+        }
+
+        .price-m2 {
+            font-size: 13px;
+            color: #c3c3c3;
+        }
+
+        .address {
+            font-size: 13px;
+            color: #c3c3c3;
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid #c3c3c3;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .address i {
+            font-style: normal;
+            font-size: 14px;
+        }
+
+        .footer {
+            margin-top: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+            color: #c3c3c3;
+        }
+
+        .source {
+            font-weight: 500;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 50px;
+            background: rgb(140, 80, 80);
+            border-radius: 12px;
+            color: #11141b;
+            font-size: 16px;
+        }
